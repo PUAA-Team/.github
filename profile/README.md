@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-<!--
+
 
 **We are PUAA TEAM**
 
@@ -9,4 +9,3 @@
 👩‍💻 Why PUAA?
 🍿 PUA AI
 🧙 that's all
--->
